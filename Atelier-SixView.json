@@ -1,6 +1,6 @@
 {
   "id": "845167d6-8381-4a9c-80e5-ac25d472ec2d",
-  "revision": 0,
+  "revision": 1,
   "last_node_id": 9105,
   "last_link_id": 230,
   "nodes": [
@@ -88,7 +88,7 @@
         182
       ],
       "flags": {},
-      "order": 16,
+      "order": 14,
       "mode": 0,
       "properties": {
         "Node name for S&R": "CFGOverride",
@@ -129,7 +129,7 @@
         122
       ],
       "flags": {},
-      "order": 24,
+      "order": 21,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RescaleCFG",
@@ -168,7 +168,7 @@
         122
       ],
       "flags": {},
-      "order": 33,
+      "order": 30,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ModelSamplingSD3",
@@ -207,7 +207,7 @@
         182
       ],
       "flags": {},
-      "order": 17,
+      "order": 15,
       "mode": 0,
       "properties": {
         "Node name for S&R": "CFGOverride",
@@ -248,7 +248,7 @@
         122
       ],
       "flags": {},
-      "order": 25,
+      "order": 22,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RescaleCFG",
@@ -321,7 +321,7 @@
         368
       ],
       "flags": {},
-      "order": 44,
+      "order": 41,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler",
@@ -382,7 +382,7 @@
         144
       ],
       "flags": {},
-      "order": 46,
+      "order": 43,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VaeDecodeStructureTrellis2",
@@ -426,7 +426,7 @@
         136
       ],
       "flags": {},
-      "order": 48,
+      "order": 45,
       "mode": 0,
       "properties": {
         "Node name for S&R": "Trellis2ShapeStage",
@@ -455,16 +455,16 @@
           "name": "positive",
           "type": "CONDITIONING",
           "links": [
-            13,
-            14
+            14,
+            13
           ]
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
           "links": [
-            16,
-            17
+            17,
+            16
           ]
         },
         {
@@ -488,7 +488,7 @@
         368
       ],
       "flags": {},
-      "order": 52,
+      "order": 49,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler (512)",
@@ -549,7 +549,7 @@
         188
       ],
       "flags": {},
-      "order": 55,
+      "order": 52,
       "mode": 0,
       "properties": {
         "Node name for S&R": "Trellis2UpsampleStage",
@@ -618,7 +618,7 @@
         368
       ],
       "flags": {},
-      "order": 58,
+      "order": 55,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler (1024)",
@@ -679,7 +679,7 @@
         114
       ],
       "flags": {},
-      "order": 61,
+      "order": 58,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VaeDecodeShapeTrellis",
@@ -725,7 +725,7 @@
         114
       ],
       "flags": {},
-      "order": 64,
+      "order": 61,
       "mode": 0,
       "properties": {
         "Node name for S&R": "GetMeshInfo",
@@ -766,7 +766,7 @@
         392
       ],
       "flags": {},
-      "order": 67,
+      "order": 64,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RemeshMesh",
@@ -814,7 +814,7 @@
         82
       ],
       "flags": {},
-      "order": 69,
+      "order": 66,
       "mode": 0,
       "properties": {
         "Node name for S&R": "DecimateMesh",
@@ -855,7 +855,7 @@
         122
       ],
       "flags": {},
-      "order": 71,
+      "order": 67,
       "mode": 0,
       "properties": {
         "Node name for S&R": "MeshSmoothNormals",
@@ -875,10 +875,10 @@
           "type": "MESH",
           "links": [
             42,
-            43,
             45,
-            49,
-            53
+            53,
+            43,
+            49
           ]
         }
       ],
@@ -974,7 +974,7 @@
         210
       ],
       "flags": {},
-      "order": 41,
+      "order": 38,
       "mode": 0,
       "properties": {
         "Node name for S&R": "Pixal3DMultiViewConditioning"
@@ -1015,16 +1015,16 @@
           "name": "positive",
           "type": "CONDITIONING",
           "links": [
-            38,
-            39
+            39,
+            38
           ]
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
           "links": [
-            40,
-            41
+            41,
+            40
           ]
         }
       ],
@@ -1044,7 +1044,7 @@
         180
       ],
       "flags": {},
-      "order": 37,
+      "order": 34,
       "mode": 0,
       "properties": {
         "Node name for S&R": "Pixal3DPreparerVues"
@@ -1129,7 +1129,7 @@
         560
       ],
       "flags": {},
-      "order": 74,
+      "order": 68,
       "mode": 0,
       "properties": {
         "Node name for S&R": "SaveGLB"
@@ -1160,7 +1160,7 @@
         190
       ],
       "flags": {},
-      "order": 42,
+      "order": 39,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -1200,7 +1200,7 @@
       "outputs": [],
       "title": "Mode d'emploi",
       "widgets_values": [
-        "## Une seule image : les 6 vues ensemble\n\n1. **TA PLANCHE** : une image avec 6 personnages : FACE, PROFIL, DOS en **gris**, puis les 3 mêmes **en couleur**. Fond uni, corps en entier, **de l'espace entre les personnages**. Image en 2K ou 4K de préférence.\n2. **MON PROFIL REGARDE À GAUCHE ?** Coche si oui.\n3. **Un équipement caché** (épaulière, sacoche…) sur le côté que le profil ne montre pas ? Coche et décris-le. Sinon décoche.\n4. **Exécuter**. Regarde d'abord « Vérifie ici » : si une vue est mal rangée, arrête et change la planche.\n\nRésultats dans `output/3d` : **Detail-max-forme**, puis **Detail-max-texture**.\n\n### Texte à donner à ton générateur d'images\nCharacter turnaround sheet, 2 rows of 3 full-body views of the same character on a plain white background. Top row: untextured smooth light gray clay 3D model, no wireframe, no color: front view, right side view facing right, back view. Bottom row: exactly the same three views with full colors and textures, same pose, same scale, same positions. A-pose, arms slightly away from the body, feet flat, orthographic, even flat lighting, no shadow on the ground, wide empty space between figures, nothing touching, no text, no labels, no lines. Character: **(décris ton personnage)**"
+        "## Une seule image : les 6 vues ensemble\n\n1. **TA PLANCHE** : une image avec 6 personnages : FACE, PROFIL, DOS en **gris**, puis les 3 mêmes **en couleur**. Fond uni, corps en entier, **de l'espace entre les personnages**. Image en 2K ou 4K de préférence.\n2. **MON PROFIL REGARDE À GAUCHE ?** Coche si oui.\nLe profil opposé est obtenu par symétrie horizontale.\n3. **Exécuter**. Regarde d'abord « Vérifie ici » : si une vue est mal rangée, arrête et change la planche.\n\nRésultats dans `output/3d` : **Detail-max-forme**, puis **Detail-max-texture**.\n\n### Texte à donner à ton générateur d'images\nCharacter turnaround sheet, 2 rows of 3 full-body views of the same character on a plain white background. Top row: untextured smooth light gray clay 3D model, no wireframe, no color: front view, right side view facing right, back view. Bottom row: exactly the same three views with full colors and textures, same pose, same scale, same positions. A-pose, arms slightly away from the body, feet flat, orthographic, even flat lighting, no shadow on the ground, wide empty space between figures, nothing touching, no text, no labels, no lines. Character: **(décris ton personnage)**"
       ],
       "color": "#432",
       "bgcolor": "#653"
@@ -1217,7 +1217,7 @@
         178
       ],
       "flags": {},
-      "order": 75,
+      "order": 69,
       "mode": 0,
       "properties": {
         "Node name for S&R": "CreateCameraOrbit"
@@ -1260,7 +1260,7 @@
         250
       ],
       "flags": {},
-      "order": 78,
+      "order": 71,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -1326,7 +1326,7 @@
         90
       ],
       "flags": {},
-      "order": 81,
+      "order": 73,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierArgile"
@@ -1365,7 +1365,7 @@
         560
       ],
       "flags": {},
-      "order": 84,
+      "order": 75,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -1398,7 +1398,7 @@
         82
       ],
       "flags": {},
-      "order": 76,
+      "order": 70,
       "mode": 0,
       "properties": {
         "Node name for S&R": "DecimateMesh"
@@ -1437,7 +1437,7 @@
         58
       ],
       "flags": {},
-      "order": 79,
+      "order": 72,
       "mode": 0,
       "properties": {
         "Node name for S&R": "MeshSmoothNormals"
@@ -1474,7 +1474,7 @@
         130
       ],
       "flags": {},
-      "order": 82,
+      "order": 74,
       "mode": 0,
       "properties": {
         "Node name for S&R": "UnwrapMesh"
@@ -1525,7 +1525,7 @@
         126
       ],
       "flags": {},
-      "order": 85,
+      "order": 76,
       "mode": 0,
       "properties": {
         "Node name for S&R": "BakeNormalMapFromMesh"
@@ -1569,7 +1569,7 @@
         178
       ],
       "flags": {},
-      "order": 90,
+      "order": 79,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierCalerPhotos"
@@ -1682,7 +1682,7 @@
         250
       ],
       "flags": {},
-      "order": 95,
+      "order": 84,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -1748,7 +1748,7 @@
         82
       ],
       "flags": {},
-      "order": 18,
+      "order": 16,
       "mode": 0,
       "properties": {
         "Node name for S&R": "LoraLoaderModelOnly"
@@ -1787,7 +1787,7 @@
         82
       ],
       "flags": {},
-      "order": 26,
+      "order": 23,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ModelSamplingAuraFlow"
@@ -1826,7 +1826,7 @@
         82
       ],
       "flags": {},
-      "order": 34,
+      "order": 31,
       "mode": 0,
       "properties": {
         "Node name for S&R": "CFGNorm"
@@ -1848,8 +1848,7 @@
             107,
             145,
             164,
-            183,
-            204
+            183
           ]
         }
       ],
@@ -1887,8 +1886,7 @@
             108,
             139,
             157,
-            176,
-            197
+            176
           ]
         }
       ],
@@ -1933,10 +1931,7 @@
             169,
             175,
             178,
-            188,
-            196,
-            199,
-            209
+            188
           ]
         }
       ],
@@ -1957,7 +1952,7 @@
         166
       ],
       "flags": {},
-      "order": 98,
+      "order": 87,
       "mode": 0,
       "properties": {
         "Node name for S&R": "BakeTextureFromViews"
@@ -2019,7 +2014,7 @@
         190
       ],
       "flags": {},
-      "order": 99,
+      "order": 88,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -2084,7 +2079,7 @@
         640
       ],
       "flags": {},
-      "order": 103,
+      "order": 92,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -2117,7 +2112,7 @@
         166
       ],
       "flags": {},
-      "order": 104,
+      "order": 93,
       "mode": 0,
       "properties": {
         "Node name for S&R": "BakeTextureFromViews"
@@ -2178,7 +2173,7 @@
         126
       ],
       "flags": {},
-      "order": 106,
+      "order": 95,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ApplyTextureToMesh"
@@ -2241,7 +2236,7 @@
         190
       ],
       "flags": {},
-      "order": 100,
+      "order": 89,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -2306,7 +2301,7 @@
         640
       ],
       "flags": {},
-      "order": 105,
+      "order": 94,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -2339,7 +2334,7 @@
         166
       ],
       "flags": {},
-      "order": 107,
+      "order": 96,
       "mode": 0,
       "properties": {
         "Node name for S&R": "BakeTextureFromViews"
@@ -2400,7 +2395,7 @@
         126
       ],
       "flags": {},
-      "order": 108,
+      "order": 97,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ApplyTextureToMesh"
@@ -2465,7 +2460,7 @@
         860
       ],
       "flags": {},
-      "order": 109,
+      "order": 98,
       "mode": 0,
       "properties": {},
       "inputs": [
@@ -2494,7 +2489,7 @@
         190
       ],
       "flags": {},
-      "order": 110,
+      "order": 99,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -2557,7 +2552,7 @@
         420
       ],
       "flags": {},
-      "order": 112,
+      "order": 101,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -2590,7 +2585,7 @@
         190
       ],
       "flags": {},
-      "order": 111,
+      "order": 100,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -2653,7 +2648,7 @@
         420
       ],
       "flags": {},
-      "order": 113,
+      "order": 102,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -2686,7 +2681,7 @@
         344
       ],
       "flags": {},
-      "order": 96,
+      "order": 85,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierPeindreForme"
@@ -2786,7 +2781,7 @@
         344
       ],
       "flags": {},
-      "order": 101,
+      "order": 90,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierPeindreForme"
@@ -2886,7 +2881,7 @@
         344
       ],
       "flags": {},
-      "order": 102,
+      "order": 91,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierPeindreForme"
@@ -2986,7 +2981,7 @@
         190
       ],
       "flags": {},
-      "order": 91,
+      "order": 80,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -3052,7 +3047,7 @@
         190
       ],
       "flags": {},
-      "order": 92,
+      "order": 81,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -3116,7 +3111,7 @@
         190
       ],
       "flags": {},
-      "order": 93,
+      "order": 82,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -3180,7 +3175,7 @@
         190
       ],
       "flags": {},
-      "order": 94,
+      "order": 83,
       "mode": 0,
       "properties": {
         "Node name for S&R": "RenderMesh"
@@ -3244,7 +3239,7 @@
         640
       ],
       "flags": {},
-      "order": 97,
+      "order": 86,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -3266,70 +3261,6 @@
       "title": "1 : la forme peinte"
     },
     {
-      "id": 7007,
-      "type": "PrimitiveBoolean",
-      "pos": [
-        900,
-        235
-      ],
-      "size": [
-        377.007421875,
-        90
-      ],
-      "flags": {},
-      "order": 9,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveBoolean"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "BOOLEAN",
-          "type": "BOOLEAN",
-          "links": [
-            210
-          ]
-        }
-      ],
-      "title": "UN ÉQUIPEMENT CACHÉ DU CÔTÉ NON VISIBLE ?",
-      "widgets_values": [
-        false
-      ]
-    },
-    {
-      "id": 7006,
-      "type": "PrimitiveString",
-      "pos": [
-        930,
-        370
-      ],
-      "size": [
-        300,
-        90
-      ],
-      "flags": {},
-      "order": 10,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "PrimitiveString"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            193
-          ]
-        }
-      ],
-      "title": "LEQUEL ? (en anglais)",
-      "widgets_values": [
-        ""
-      ]
-    },
-    {
       "id": 7001,
       "type": "PrimitiveBoolean",
       "pos": [
@@ -3341,7 +3272,7 @@
         90
       ],
       "flags": {},
-      "order": 11,
+      "order": 9,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PrimitiveBoolean"
@@ -3379,7 +3310,7 @@
         90
       ],
       "flags": {},
-      "order": 12,
+      "order": 10,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PrimitiveBoolean"
@@ -3414,7 +3345,7 @@
         290
       ],
       "flags": {},
-      "order": 13,
+      "order": 11,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PrimitiveStringMultiline"
@@ -3448,7 +3379,7 @@
         100
       ],
       "flags": {},
-      "order": 28,
+      "order": 25,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -3501,7 +3432,7 @@
         100
       ],
       "flags": {},
-      "order": 29,
+      "order": 26,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -3554,7 +3485,7 @@
         60
       ],
       "flags": {},
-      "order": 14,
+      "order": 12,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PrimitiveString"
@@ -3586,7 +3517,7 @@
         100
       ],
       "flags": {},
-      "order": 22,
+      "order": 19,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -3641,7 +3572,7 @@
         166
       ],
       "flags": {},
-      "order": 20,
+      "order": 17,
       "mode": 0,
       "properties": {
         "Node name for S&R": "StringConcatenate"
@@ -3683,7 +3614,7 @@
         166
       ],
       "flags": {},
-      "order": 21,
+      "order": 18,
       "mode": 0,
       "properties": {
         "Node name for S&R": "StringConcatenate"
@@ -3726,7 +3657,7 @@
         130
       ],
       "flags": {},
-      "order": 27,
+      "order": 24,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ImageScaleToTotalPixels"
@@ -3767,7 +3698,7 @@
         60
       ],
       "flags": {},
-      "order": 35,
+      "order": 32,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEEncode"
@@ -3806,7 +3737,7 @@
         200
       ],
       "flags": {},
-      "order": 36,
+      "order": 33,
       "mode": 0,
       "properties": {
         "Node name for S&R": "TextEncodeQwenImageEditPlus"
@@ -3875,7 +3806,7 @@
         60
       ],
       "flags": {},
-      "order": 40,
+      "order": 37,
       "mode": 0,
       "properties": {
         "Node name for S&R": "FluxKontextMultiReferenceLatentMethod"
@@ -3913,7 +3844,7 @@
         60
       ],
       "flags": {},
-      "order": 43,
+      "order": 40,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ConditioningZeroOut"
@@ -3947,7 +3878,7 @@
         290
       ],
       "flags": {},
-      "order": 45,
+      "order": 42,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler"
@@ -4006,7 +3937,7 @@
         60
       ],
       "flags": {},
-      "order": 47,
+      "order": 44,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEDecode"
@@ -4047,7 +3978,7 @@
         100
       ],
       "flags": {},
-      "order": 49,
+      "order": 46,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -4079,7 +4010,6 @@
           "name": "output",
           "type": "IMAGE",
           "links": [
-            201,
             219
           ]
         }
@@ -4101,7 +4031,7 @@
         130
       ],
       "flags": {},
-      "order": 30,
+      "order": 27,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ImageScaleToTotalPixels"
@@ -4142,7 +4072,7 @@
         60
       ],
       "flags": {},
-      "order": 38,
+      "order": 35,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEEncode"
@@ -4181,7 +4111,7 @@
         200
       ],
       "flags": {},
-      "order": 50,
+      "order": 47,
       "mode": 0,
       "properties": {
         "Node name for S&R": "TextEncodeQwenImageEditPlus"
@@ -4250,7 +4180,7 @@
         60
       ],
       "flags": {},
-      "order": 53,
+      "order": 50,
       "mode": 0,
       "properties": {
         "Node name for S&R": "FluxKontextMultiReferenceLatentMethod"
@@ -4288,7 +4218,7 @@
         60
       ],
       "flags": {},
-      "order": 56,
+      "order": 53,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ConditioningZeroOut"
@@ -4322,7 +4252,7 @@
         290
       ],
       "flags": {},
-      "order": 59,
+      "order": 56,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler"
@@ -4381,7 +4311,7 @@
         60
       ],
       "flags": {},
-      "order": 62,
+      "order": 59,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEDecode"
@@ -4420,7 +4350,7 @@
         100
       ],
       "flags": {},
-      "order": 65,
+      "order": 62,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -4475,7 +4405,7 @@
         130
       ],
       "flags": {},
-      "order": 31,
+      "order": 28,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ImageScaleToTotalPixels"
@@ -4516,7 +4446,7 @@
         60
       ],
       "flags": {},
-      "order": 39,
+      "order": 36,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEEncode"
@@ -4555,7 +4485,7 @@
         200
       ],
       "flags": {},
-      "order": 51,
+      "order": 48,
       "mode": 0,
       "properties": {
         "Node name for S&R": "TextEncodeQwenImageEditPlus"
@@ -4624,7 +4554,7 @@
         60
       ],
       "flags": {},
-      "order": 54,
+      "order": 51,
       "mode": 0,
       "properties": {
         "Node name for S&R": "FluxKontextMultiReferenceLatentMethod"
@@ -4662,7 +4592,7 @@
         60
       ],
       "flags": {},
-      "order": 57,
+      "order": 54,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ConditioningZeroOut"
@@ -4696,7 +4626,7 @@
         290
       ],
       "flags": {},
-      "order": 60,
+      "order": 57,
       "mode": 0,
       "properties": {
         "Node name for S&R": "KSampler"
@@ -4755,7 +4685,7 @@
         60
       ],
       "flags": {},
-      "order": 63,
+      "order": 60,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAEDecode"
@@ -4794,7 +4724,7 @@
         100
       ],
       "flags": {},
-      "order": 66,
+      "order": 63,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -4847,7 +4777,7 @@
         80
       ],
       "flags": {},
-      "order": 68,
+      "order": 65,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ImageFlip"
@@ -4864,429 +4794,15 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            194,
-            212
-          ]
-        }
-      ],
-      "widgets_values": [
-        "y-axis: horizontally"
-      ]
-    },
-    {
-      "id": 7008,
-      "type": "StringConcatenate",
-      "pos": [
-        2600,
-        4250
-      ],
-      "size": [
-        290,
-        166
-      ],
-      "flags": {},
-      "order": 19,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "StringConcatenate"
-      },
-      "inputs": [
-        {
-          "name": "string_b",
-          "type": "STRING",
-          "widget": {
-            "name": "string_b"
-          },
-          "link": 193
-        }
-      ],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            198
-          ]
-        }
-      ],
-      "widgets_values": [
-        "Picture 1 is a side view of a character. Picture 2 is the same character seen from the front. Edit Picture 1: on the side of the body facing the viewer, add this gear exactly as it looks in Picture 2, with the same metal, leather, colors and size: ",
-        "",
-        ". Keep the full body from head to boots in frame, same zoom, same position. Change nothing else: same pose, same side view, same silhouette, same hair, same clothes, same colors, same plain background."
-      ]
-    },
-    {
-      "id": 7400,
-      "type": "ImageScaleToTotalPixels",
-      "pos": [
-        2940,
-        4150
-      ],
-      "size": [
-        290,
-        130
-      ],
-      "flags": {},
-      "order": 70,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "ImageScaleToTotalPixels"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 194
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            195,
-            200
-          ]
-        }
-      ],
-      "title": "Taille (autre côté)",
-      "widgets_values": [
-        "lanczos",
-        1.5,
-        16
-      ]
-    },
-    {
-      "id": 7401,
-      "type": "VAEEncode",
-      "pos": [
-        2940,
-        4330
-      ],
-      "size": [
-        290,
-        60
-      ],
-      "flags": {},
-      "order": 72,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "VAEEncode"
-      },
-      "inputs": [
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 195
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 196
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            207
-          ]
-        }
-      ]
-    },
-    {
-      "id": 7402,
-      "type": "TextEncodeQwenImageEditPlus",
-      "pos": [
-        3280,
-        4150
-      ],
-      "size": [
-        311.2662109375,
-        200
-      ],
-      "flags": {},
-      "order": 73,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "TextEncodeQwenImageEditPlus"
-      },
-      "inputs": [
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 197
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": 198
-        },
-        {
-          "name": "vae",
-          "shape": 7,
-          "type": "VAE",
-          "link": 199
-        },
-        {
-          "name": "image1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 200
-        },
-        {
-          "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 201
-        },
-        {
-          "name": "image3",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            202
-          ]
-        }
-      ],
-      "widgets_values": [
-        ""
-      ]
-    },
-    {
-      "id": 7405,
-      "type": "FluxKontextMultiReferenceLatentMethod",
-      "pos": [
-        3620,
-        4150
-      ],
-      "size": [
-        335.4380859375,
-        60
-      ],
-      "flags": {},
-      "order": 77,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "FluxKontextMultiReferenceLatentMethod"
-      },
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 202
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            203,
-            205
-          ]
-        }
-      ],
-      "widgets_values": [
-        "index_timestep_zero"
-      ]
-    },
-    {
-      "id": 7406,
-      "type": "ConditioningZeroOut",
-      "pos": [
-        3620,
-        4260
-      ],
-      "size": [
-        290,
-        60
-      ],
-      "flags": {},
-      "order": 80,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "ConditioningZeroOut"
-      },
-      "inputs": [
-        {
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 203
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            206
-          ]
-        }
-      ]
-    },
-    {
-      "id": 7403,
-      "type": "KSampler",
-      "pos": [
-        3960,
-        4150
-      ],
-      "size": [
-        290,
-        290
-      ],
-      "flags": {},
-      "order": 83,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "KSampler"
-      },
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 204
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 205
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 206
-        },
-        {
-          "name": "latent_image",
-          "type": "LATENT",
-          "link": 207
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            208
-          ]
-        }
-      ],
-      "title": "Équipement de l’autre côté",
-      "widgets_values": [
-        7,
-        "fixed",
-        6,
-        1,
-        "euler",
-        "simple",
-        0.85
-      ]
-    },
-    {
-      "id": 7404,
-      "type": "VAEDecode",
-      "pos": [
-        4300,
-        4150
-      ],
-      "size": [
-        290,
-        60
-      ],
-      "flags": {},
-      "order": 86,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "VAEDecode"
-      },
-      "inputs": [
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": 208
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 209
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            211
-          ]
-        }
-      ]
-    },
-    {
-      "id": 7407,
-      "type": "ComfySwitchNode",
-      "pos": [
-        4300,
-        4260
-      ],
-      "size": [
-        290,
-        100
-      ],
-      "flags": {},
-      "order": 87,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "ComfySwitchNode"
-      },
-      "inputs": [
-        {
-          "name": "switch",
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "switch"
-          },
-          "link": 210
-        },
-        {
-          "name": "on_false",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 212
-        },
-        {
-          "name": "on_true",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 211
-        }
-      ],
-      "outputs": [
-        {
-          "name": "output",
-          "type": "IMAGE",
-          "links": [
             215,
             217
           ]
         }
       ],
-      "title": "Profil inventé",
       "widgets_values": [
-        false
-      ]
+        "y-axis: horizontally"
+      ],
+      "title": "Profil opposé (miroir)"
     },
     {
       "id": 7014,
@@ -5300,7 +4816,7 @@
         100
       ],
       "flags": {},
-      "order": 88,
+      "order": 77,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -5353,7 +4869,7 @@
         100
       ],
       "flags": {},
-      "order": 89,
+      "order": 78,
       "mode": 0,
       "properties": {
         "Node name for S&R": "ComfySwitchNode"
@@ -5406,7 +4922,7 @@
         480
       ],
       "flags": {},
-      "order": 15,
+      "order": 13,
       "mode": 0,
       "properties": {
         "Node name for S&R": "LoadImage"
@@ -5444,7 +4960,7 @@
         190
       ],
       "flags": {},
-      "order": 23,
+      "order": 20,
       "mode": 0,
       "properties": {
         "Node name for S&R": "AtelierDecouperPlanche"
@@ -5525,7 +5041,7 @@
         430
       ],
       "flags": {},
-      "order": 32,
+      "order": 29,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -6917,166 +6433,6 @@
       "IMAGE"
     ],
     [
-      193,
-      7006,
-      0,
-      7008,
-      0,
-      "STRING"
-    ],
-    [
-      194,
-      7013,
-      0,
-      7400,
-      0,
-      "IMAGE"
-    ],
-    [
-      195,
-      7400,
-      0,
-      7401,
-      0,
-      "IMAGE"
-    ],
-    [
-      196,
-      5035,
-      0,
-      7401,
-      1,
-      "VAE"
-    ],
-    [
-      197,
-      5034,
-      0,
-      7402,
-      0,
-      "CLIP"
-    ],
-    [
-      198,
-      7008,
-      0,
-      7402,
-      1,
-      "STRING"
-    ],
-    [
-      199,
-      5035,
-      0,
-      7402,
-      2,
-      "VAE"
-    ],
-    [
-      200,
-      7400,
-      0,
-      7402,
-      3,
-      "IMAGE"
-    ],
-    [
-      201,
-      7107,
-      0,
-      7402,
-      4,
-      "IMAGE"
-    ],
-    [
-      202,
-      7402,
-      0,
-      7405,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      203,
-      7405,
-      0,
-      7406,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      204,
-      5033,
-      0,
-      7403,
-      0,
-      "MODEL"
-    ],
-    [
-      205,
-      7405,
-      0,
-      7403,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      206,
-      7406,
-      0,
-      7403,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      207,
-      7401,
-      0,
-      7403,
-      3,
-      "LATENT"
-    ],
-    [
-      208,
-      7403,
-      0,
-      7404,
-      0,
-      "LATENT"
-    ],
-    [
-      209,
-      5035,
-      0,
-      7404,
-      1,
-      "VAE"
-    ],
-    [
-      210,
-      7007,
-      0,
-      7407,
-      0,
-      "BOOLEAN"
-    ],
-    [
-      211,
-      7404,
-      0,
-      7407,
-      2,
-      "IMAGE"
-    ],
-    [
-      212,
-      7013,
-      0,
-      7407,
-      1,
-      "IMAGE"
-    ],
-    [
       213,
       7001,
       0,
@@ -7094,7 +6450,7 @@
     ],
     [
       215,
-      7407,
+      7013,
       0,
       7014,
       1,
@@ -7110,7 +6466,7 @@
     ],
     [
       217,
-      7407,
+      7013,
       0,
       7015,
       2,

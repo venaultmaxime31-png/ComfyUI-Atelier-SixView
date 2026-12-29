@@ -40,7 +40,7 @@ These links open the upstream file pages. Review each model's terms before use. 
 
 ## Run and inspect
 
-1. Leave the color reference option on. If an asymmetric item is completely hidden in the side view, enable **UN ÉQUIPEMENT CACHÉ** and describe it in English in **LEQUEL ?**. Otherwise leave it off.
+1. Leave the color reference option on. The opposite side uses a horizontal mirror of the supplied profile. Check asymmetric details against the front and back views.
 2. Queue a single run. Inspect the first split preview. Cancel and fix the input if the order or crops are wrong.
 3. Check `output/3d/Detail-max-forme*.glb` for silhouette or perspective issues. Correct the references before trying to fix these in the texture.
 4. The painting passes cover the initial texture, seam repair and head refinement. Inspect `output/3d/Detail-max-texture*.glb` from both sides. A finished gray export alone does not mean texturing has completed.

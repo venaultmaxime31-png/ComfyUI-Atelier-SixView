@@ -26,6 +26,23 @@ def check_graph():
             assert socket.get("link") is None or socket["link"] in links
         for socket in node.get("outputs", []):
             assert all(key in links for key in socket.get("links") or [])
+    def source_for(node_id, socket):
+        link = next(port["link"] for port in nodes[node_id]["inputs"] if port["name"] == socket)
+        return links[link][1]
+
+    # Flipping the view direction must swap the original and mirrored profiles.
+    mirror = 7013
+    assert nodes[mirror]["type"] == "ImageFlip"
+    assert nodes[mirror]["widgets_values"] == ["y-axis: horizontally"]
+    assert source_for(mirror, "image") == 7207
+    left = source_for(5021, "profil_vers_gauche")
+    right = source_for(5021, "profil_vers_droite")
+    for side in (left, right):
+        assert nodes[side]["type"] == "ComfySwitchNode"
+        assert source_for(side, "switch") == 7001
+    assert (source_for(left, "on_false"), source_for(right, "on_false")) == (mirror, 7207)
+    assert (source_for(left, "on_true"), source_for(right, "on_true")) == (7207, mirror)
+
     source = ast.parse((ROOT / "__init__.py").read_text(encoding="utf-8"))
     defined = {n.name for n in source.body if isinstance(n, ast.ClassDef)}
     reg = next(n.value for n in source.body if isinstance(n, ast.Assign)

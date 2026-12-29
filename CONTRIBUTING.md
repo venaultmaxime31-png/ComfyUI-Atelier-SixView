@@ -19,7 +19,7 @@ Issues and pull requests in English or French are welcome.
 
 ## Useful first projects
 
-- Add a synthetic regression case for a profile with a shield or large shoulder pad.
+- Add a synthetic regression case for a left-facing profile with a wide silhouette.
 - Improve seam repair where clothing overlaps skin.
 - Compare a reduced-memory preset against the original high-detail settings.
 - Translate the workflow notes without changing socket names or existing node IDs.
